@@ -1,3 +1,43 @@
+## [12.1.1](https://github.com/Protelis/Protelis-Demo/compare/12.1.0...12.1.1) (2026-12-03)
+
+### Dependency updates
+
+* **core-deps:** update dependency org.jetbrains.kotlin.jvm to v2.5.0 ([#1618](https://github.com/Protelis/Protelis-Demo/issues/1618)) ([c3884b6](https://github.com/Protelis/Protelis-Demo/commit/c3884b6908250fd9539a24b9d6ec2a4cbf05886e))
+* **deps:** update dependency de.fraunhofer.iosb.io.moquette:moquette-broker to v0.18.7 ([#1610](https://github.com/Protelis/Protelis-Demo/issues/1610)) ([92e1da2](https://github.com/Protelis/Protelis-Demo/commit/92e1da210cf759c0ed6c8c25225d597637a2308e))
+* **deps:** update dependency io.mockk:mockk to v1.14.12 ([#1603](https://github.com/Protelis/Protelis-Demo/issues/1603)) ([f691ae7](https://github.com/Protelis/Protelis-Demo/commit/f691ae732f88b62387c0793a9578f0f5720ebae7))
+* **deps:** update dependency io.mockk:mockk to v1.14.13 ([#1617](https://github.com/Protelis/Protelis-Demo/issues/1617)) ([fd44c68](https://github.com/Protelis/Protelis-Demo/commit/fd44c685b98cda280c2d945356ba23e7583d09c9))
+* **deps:** update dependency org.protelis:protelis to v20.1.0 ([#1591](https://github.com/Protelis/Protelis-Demo/issues/1591)) ([84cf3a2](https://github.com/Protelis/Protelis-Demo/commit/84cf3a29845f759c795d1a84c3651ec1e01ab94b))
+* **deps:** update dependency org.protelis:protelis to v20.1.1 ([#1611](https://github.com/Protelis/Protelis-Demo/issues/1611)) ([71ed5c3](https://github.com/Protelis/Protelis-Demo/commit/71ed5c364ebb29b36bd426aef6f21e64d244d0f9))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.158 ([#1601](https://github.com/Protelis/Protelis-Demo/issues/1601)) ([ade84e5](https://github.com/Protelis/Protelis-Demo/commit/ade84e503b0524927ba0f9c7e4102dc2fcc97fd8))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#1607](https://github.com/Protelis/Protelis-Demo/issues/1607)) ([860bc9e](https://github.com/Protelis/Protelis-Demo/commit/860bc9ebf9ba9c20994215c3b7b57098c8915f02))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#1609](https://github.com/Protelis/Protelis-Demo/issues/1609)) ([9ccec16](https://github.com/Protelis/Protelis-Demo/commit/9ccec162ae131429cfa7a44bb164a63dd3f87041))
+* **deps:** update gradle to v9.8.2 ([df4f8f5](https://github.com/Protelis/Protelis-Demo/commit/df4f8f53972b9d92acc778823709e0f1b24896b2))
+* **deps:** update gradle to v9.9.0 ([c75a387](https://github.com/Protelis/Protelis-Demo/commit/c75a387b1cf1c903e6ee0ce5c11e28ae5ef73d85))
+* **deps:** update gradle to v9.9.1 ([5997f80](https://github.com/Protelis/Protelis-Demo/commit/5997f809c4ce49ea8798dacd2eaa3ded59fbd9f7))
+* **deps:** update gradle to v9.9.2 ([#1608](https://github.com/Protelis/Protelis-Demo/issues/1608)) ([5226421](https://github.com/Protelis/Protelis-Demo/commit/5226421ec93ce56f59f5b0ec44b9bfe970857d00))
+* **deps:** update gradle to v9.9.3 ([#1613](https://github.com/Protelis/Protelis-Demo/issues/1613)) ([ebdeb39](https://github.com/Protelis/Protelis-Demo/commit/ebdeb398351da49d8b066611804996173b313943))
+* **deps:** update kotest to v6.2.7 ([#1605](https://github.com/Protelis/Protelis-Demo/issues/1605)) ([3170754](https://github.com/Protelis/Protelis-Demo/commit/317075408ed4579ec5bf833b1997fc6d697ffb52))
+* **deps:** update mockito monorepo to v5.25.0 ([#1612](https://github.com/Protelis/Protelis-Demo/issues/1612)) ([a9778cf](https://github.com/Protelis/Protelis-Demo/commit/a9778cfc8153c3282a12a3906046bc66585f3842))
+* **deps:** update node.js to 26.14 ([#1619](https://github.com/Protelis/Protelis-Demo/issues/1619)) ([ad3262c](https://github.com/Protelis/Protelis-Demo/commit/ad3262c96b9d8ee84e4610d37f530aed4216c115))
+* **deps:** update node.js to v26 ([#1599](https://github.com/Protelis/Protelis-Demo/issues/1599)) ([d733353](https://github.com/Protelis/Protelis-Demo/commit/d733353eab1d4d7c44c503a7ab7e654c19cd28ca))
+* **deps:** update plugin com.gradle.develocity to v4.6.1 ([#1593](https://github.com/Protelis/Protelis-Demo/issues/1593)) ([46a21f6](https://github.com/Protelis/Protelis-Demo/commit/46a21f6c9dae7a8f83032d435422387111604be4))
+* **deps:** update plugin gitsemver to v7.1.0 ([#1594](https://github.com/Protelis/Protelis-Demo/issues/1594)) ([b381eb2](https://github.com/Protelis/Protelis-Demo/commit/b381eb2a9a627aa3f0c6bf2c57a36978bbc59df0))
+* **deps:** update plugin gitsemver to v7.2.0 ([#1596](https://github.com/Protelis/Protelis-Demo/issues/1596)) ([ffc51b7](https://github.com/Protelis/Protelis-Demo/commit/ffc51b77c21c13299ea6cb79b8378ac2e1a4f546))
+* **deps:** update plugin gitsemver to v7.3.0 ([#1597](https://github.com/Protelis/Protelis-Demo/issues/1597)) ([a1cc319](https://github.com/Protelis/Protelis-Demo/commit/a1cc319ba6141bb2efcd1238e262960e3d120e3b))
+* **deps:** update plugin multijvmtesting to v4.5.11 ([#1595](https://github.com/Protelis/Protelis-Demo/issues/1595)) ([1c691b0](https://github.com/Protelis/Protelis-Demo/commit/1c691b072cce344c664ecbab53ddc96acbf09b1c))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1614](https://github.com/Protelis/Protelis-Demo/issues/1614)) ([bca15c5](https://github.com/Protelis/Protelis-Demo/commit/bca15c56dd711819bf1f3055bb3d57e9f08cb5b1))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.50 ([#1598](https://github.com/Protelis/Protelis-Demo/issues/1598)) ([b462b51](https://github.com/Protelis/Protelis-Demo/commit/b462b511b5af9f690f3d3c47a9a4b00443f1dab7))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.51 ([#1600](https://github.com/Protelis/Protelis-Demo/issues/1600)) ([41897ca](https://github.com/Protelis/Protelis-Demo/commit/41897cad11929f22036971ac99b88ce3d237f20b))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.52 ([#1606](https://github.com/Protelis/Protelis-Demo/issues/1606)) ([e628fd8](https://github.com/Protelis/Protelis-Demo/commit/e628fd8f5c8984f5562d048868e9acc93e07cfba))
+
+### General maintenance
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([682d5cd](https://github.com/Protelis/Protelis-Demo/commit/682d5cdb894a868463b59479336f28422dcf47d5))
+* **deps-dev:** bump undici from 7.16.0 to 7.30.2 ([c279d46](https://github.com/Protelis/Protelis-Demo/commit/c279d4615bae3b7ff8fee56c6837f8f793c4029c))
+
 ## [12.1.0](https://github.com/Protelis/Protelis-Demo/compare/12.0.28...12.1.0) (2026-10-18)
 
 ### ⚠ BREAKING CHANGES
