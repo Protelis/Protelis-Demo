@@ -58,7 +58,9 @@ public class DeviceCapabilities extends AbstractExecutionContext<DeviceCapabilit
     }
 
     /**
-     * @return new instance of device capabilities.
+     * Creates a new instance of these device capabilities.
+     *
+     * @return a new instance of device capabilities
      */
     @Override
     protected DeviceCapabilities instance() {

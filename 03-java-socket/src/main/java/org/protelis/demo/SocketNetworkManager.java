@@ -203,6 +203,8 @@ public class SocketNetworkManager implements NetworkManager {
     }
 
     /**
+     * Getter for the device id.
+     *
      * @return the device id
      */
     public DeviceUID getDeviceUID() {
@@ -210,6 +212,8 @@ public class SocketNetworkManager implements NetworkManager {
     }
 
     /**
+     * Getter for the server port.
+     *
      * @return the server port
      */
     public int getPort() {
@@ -217,6 +221,8 @@ public class SocketNetworkManager implements NetworkManager {
     }
 
     /**
+     * Getter for the neighbors.
+     *
      * @return the neighbors
      */
     public Set<IPv4Host> getNeighbors() {
