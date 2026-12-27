@@ -1,9 +1,10 @@
 .gradle
-build/
-out
 .idea/
 .kotlin/
+build/
 data/
+node_modules/
+out/
 
 # Ignore Eclipse project and settings
 .project
