@@ -53,7 +53,7 @@ If that happens, retry with `-Dorg.gradle.jvmargs="-Xmx3g -XX:MaxMetaspaceSize=2
   SpotBugs annotations are available as `compileOnly`.
 - Every public class and member needs KDoc or Javadoc.
 - Run `./gradlew build` locally before pushing.
-  CI builds on Ubuntu, macOS and Windows with `DanySK/build-check-deploy-gradle-action`.
+  CI builds on Ubuntu and Windows (plus macOS, on `master` only) with `DanySK/build-check-deploy-gradle-action`.
 
 ## Commits and releases
 

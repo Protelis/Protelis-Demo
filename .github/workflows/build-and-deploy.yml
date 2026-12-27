@@ -15,13 +15,25 @@ jobs:
           org: Protelis
           app-client-id: ${{ vars.PROTELIS_SELF_HOSTED_RUNNERS_APP_ID }}
           app-private-key: ${{ secrets.PROTELIS_SELF_HOSTED_RUNNERS_PRIVATE_KEY }}
+  # macOS runners are scarce: use them only on master
+  compute-exclusions:
+    runs-on: ubuntu-slim
+    outputs:
+      exclude: ${{ steps.macos.outputs.exclude || '[]' }}
+    steps:
+      - name: Exclude macOS outside master
+        id: macos
+        if: github.ref != 'refs/heads/master'
+        run: echo 'exclude=[{"os":"macos"}]' >> "$GITHUB_OUTPUT"
   # Runs all tests
   build:
     needs:
       - find-runner
+      - compute-exclusions
     strategy:
       matrix:
         os: [ windows, macos, ubuntu ]
+        exclude: ${{ fromJSON(needs.compute-exclusions.outputs.exclude) }}
       fail-fast: false
     runs-on: ${{ matrix.os == 'ubuntu' && needs.find-runner.outputs.runner_label || format('{0}-latest', matrix.os) }}
     timeout-minutes: 120
@@ -70,13 +82,13 @@ jobs:
   success:
     runs-on: ubuntu-latest
     needs:
+      - find-runner
+      - compute-exclusions
       - build
       - release
-    if: >-
-      always() && (
-        contains(join(needs.*.result, ','), 'failure')
-        || !contains(join(needs.*.result, ','), 'cancelled')
-      )
+    if: always()
     steps:
-      - name: Verify that there were no failures
-        run: ${{ !contains(join(needs.*.result, ','), 'failure') }}
+      - name: Verify that every job succeeded or was skipped
+        env:
+          RESULTS: ${{ toJSON(needs.*.result) }}
+        run: jq -e 'all(. == "success" or . == "skipped")' <<< "$RESULTS"
